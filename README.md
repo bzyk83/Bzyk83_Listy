@@ -1,6 +1,6 @@
 # Bzyk83_Listy
 
-Mała wtyczka Enigma2 do pobierania list kanałów bzyk83. Działa na starych i nowych obrazach, z Pythonem 2.6, 2.7 i 3.x.
+Wtyczka dla systemu Enigma2 do pobierania list kanałów autorstwa bzyk83. Działa na starych i nowych obrazach, z Pythonem 2.6, 2.7 i 3.x. Zalecana dla nboxa
 
 [![Okno wtyczki Bzyk83_Listy](screeny/01.jpg)](screeny/01.jpg)
 
